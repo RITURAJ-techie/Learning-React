@@ -14,7 +14,7 @@ const HookForm = () => {
     } = useForm({defaultValues:{name:"hitesh"},mode:"onTouched"});
 
     function submit(){
-      return new Promise((res) => console.log("submitted",data))
+      return new Promise((res) => console.log("submitted",data));
     }
 
     if(isSubmitSuccessful){
